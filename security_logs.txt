@@ -1,0 +1,242 @@
+ LOGI SYSTEMOWE 
+
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: patryk
+IP: 192.168.0.1
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: patryk
+IP: 192.168.0.18
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: admin
+IP: 192.168.0.9
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: admin
+IP: 192.168.0.8
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: paweł
+IP: 192.168.0.2
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: paweł
+IP: 192.168.0.18
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: paweł
+IP: 192.168.0.2
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: aneta
+IP: 192.168.0.2
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: patryk
+IP: 192.168.0.7
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: patryk
+IP: 192.168.0.16
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: aneta
+IP: 192.168.0.14
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: patryk
+IP: 192.168.0.15
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: paweł
+IP: 192.168.0.2
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: patryk
+IP: 192.168.0.17
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: paweł
+IP: 192.168.0.5
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: paweł
+IP: 192.168.0.10
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: paweł
+IP: 192.168.0.5
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4624
+Level: Information
+User: aneta
+IP: 192.168.0.3
+Action: login
+Message: Successful logon
+------------------------
+Date: 2026-03-28 15:10:58
+EventID: 4625
+Level: Error
+User: aneta
+IP: 192.168.0.17
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:10:59
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:00
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:01
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:02
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:03
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:04
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:05
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:06
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:07
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
+Date: 2026-03-28 15:11:08
+EventID: 4625
+Level: Error
+User: admin
+IP: 192.168.0.6
+Action: login
+Message: Failed logon
+------------------------
