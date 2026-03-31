@@ -77,7 +77,7 @@ for i in range(20):
     new_log = generate_logs()
     random_minutes = random.randint(60, 120)
     current_time_1 = current_time + timedelta(minutes=random_minutes)
-    new_log["Date"] = current_time.strftime('%Y-%m-%d %H:%M:%S')
+    new_log["Date"] = current_time_1.strftime('%Y-%m-%d %H:%M:%S')
     normal_logs.append(new_log)
 
 
