@@ -31,7 +31,8 @@ def generate_logs():
 
 def brute_force_generator():
     logs = []
-    user = "admin"
+    target_users = ["admin", "root"]
+    target_user = random.choice(target_users)
     ip = random.choice(users_ip)
 
     start_attack = datetime.now()
@@ -43,7 +44,7 @@ def brute_force_generator():
             "Date": formatted_date,
             "EventID": 4625,  # tylko FAIL
             "Level": "Error",
-            "User": user,
+            "User": target_user,
             "IP": ip,
             "Action": "login",
             "Message": "Failed logon"
@@ -64,7 +65,7 @@ def make_it_readable(logs):
         f"------------------------\n"
     )
 
-log = generate_logs()
+
 
 
 current_time = datetime.now()

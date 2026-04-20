@@ -7,14 +7,25 @@ def log_analyzer():
 
     for log in all_logs:
         if log["EventID"] == 4625:
-            ip = log["IP"]
-            failed_counts[ip] += 1
+            key = (log["IP"], log["User"])  #
+            failed_counts[key] += 1
 
-    for ip in failed_counts:
-        if failed_counts[ip] > limit:
-            print(f"\nWykryto możliwy atak Brute Force z IP: {ip} konto {log['User']}")
-            print(f"Powód: {failed_counts[ip]} nieudanych prób logowania")
+    for (ip, user), count in failed_counts.items():
 
-    return "Analiza zakończona"
+        if count > limit:
+            print(f"\nDetected possible Brute Force attack!")
+            print(f"IP: {ip}")
+            print(f"User: {user}")
+            print(f"Failed attempts: {count}")
 
-log_analyzer()
+            if count > 10: # wypisane ważności alertu
+                severity = "HIGH"
+            else:
+                severity = "MEDIUM"
+
+            print(f"SEVERITY: {severity}")
+
+
+
+if __name__ == "__main__":
+    log_analyzer()
